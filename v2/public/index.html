@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Question Bank v2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero card">
+        <p class="eyebrow">23MIS0659</p>
+        <h1>Modify Question Bank</h1>
+        <p class="copy">Version 2 supports editing and deleting existing questions from the bank.</p>
+      </section>
+
+      <section class="card panel">
+        <form id="questionForm" class="question-form">
+          <input type="hidden" id="editingIndex" value="" />
+          <label for="questionInput">Question</label>
+          <textarea id="questionInput" rows="4" placeholder="Enter or update a question"></textarea>
+          <div class="form-actions">
+            <button id="saveButton" type="submit">Add Question</button>
+            <button id="cancelButton" type="button" class="secondary" hidden>Cancel Edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card panel">
+        <div class="section-heading">
+          <h2>Question Bank</h2>
+          <span id="questionCount">0 questions</span>
+        </div>
+        <ul id="questionList" class="question-list"></ul>
+        <p id="emptyState" class="empty-state">No questions stored yet.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
