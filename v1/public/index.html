@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Question Bank v1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero card">
+        <p class="eyebrow">23MIS0659</p>
+        <h1>Quiz Question Bank System</h1>
+        <p class="copy">Version 1 stores questions only. No options, just a clean question bank.</p>
+      </section>
+
+      <section class="card panel">
+        <form id="questionForm" class="question-form">
+          <label for="questionInput">Add Question</label>
+          <textarea id="questionInput" rows="4" placeholder="Enter a question to store in the bank"></textarea>
+          <button type="submit">Store Question</button>
+        </form>
+      </section>
+
+      <section class="card panel">
+        <div class="section-heading">
+          <h2>Question Bank</h2>
+          <span id="questionCount">0 questions</span>
+        </div>
+        <ul id="questionList" class="question-list"></ul>
+        <p id="emptyState" class="empty-state">No questions stored yet.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
